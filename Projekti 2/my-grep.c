@@ -13,17 +13,17 @@ void grep_stream(FILE *stream, const char *searchterm) {
 		// Jos löydetään rivi, joka sisältää hakusanan, tulostetaan rivi.
 		if (strstr(line, searchterm) != NULL) {
 			printf("%s", line);
-		};
-	};
+		}
+	}
 	free(line);
-};
+}
 
 int main(int argc, char *argv[]) {
 	// Tarkistetaan, että käyttäjä antoi hakusanan.
 	if (argc < 2) {
 		printf("my-grep: searchterm [file ...]\n");
 		exit(1);
-	};
+	}
 	
 	// Määritetään, että ensimmäinen argumentti (grepin jälkeen) sisältää hakusanan.
 	char *searchterm = argv[1];

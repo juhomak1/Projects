@@ -6,7 +6,7 @@ int main(int argc, char *argv[]) {
 	if (argc < 2) {
 		printf("my-zip: file1 [file2 ...]\n");
 		exit(1);
-	};
+	}
 	
 	// Luodaan muuttujat current, joka pitää käsiteltävää merkkiä, previous, joka pitää edellistä merkkiä, ja count, joka laskee peräkkäisten samojen merkkien määrän.
 	int current;
